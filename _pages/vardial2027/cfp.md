@@ -28,9 +28,11 @@ We also accept non-archival submissions of relevant papers that have been accept
 
 ### Important Dates
 
-- Direct submission deadline: December 15, 2026
-- Pre-reviewed (ARR) submission deadline: date TBD
-- Non-archival paper submission deadline: date TBD
+The deadlines are Anywhere on Earth (AOE).
+
+- Direct submission deadline: ~~December 15, 2026~~ **December 19, 2026 (deadline extended)**
+- Pre-reviewed (ARR) submission deadline: January 13, 2027
+- Non-archival paper submission deadline: January 13, 2027
 - Notification of acceptance: January 20, 2027
 - Camera-ready paper due: January 29, 2027
 - Presenting author registration (via EACL): February 8, 2027
