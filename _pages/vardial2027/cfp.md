@@ -59,14 +59,11 @@ Submissions that violate the above policies, contain fabricated references, prom
 
 #### Direct paper submission
 
-Contributions must be submitted to Softconf: (URL to come).
+Contributions must be submitted to Softconf: [https://softconf.com/eacl2027/VarDial2027/](https://softconf.com/eacl2027/VarDial2027/).
 
 #### Papers with ARR reviews
 
 To commit a paper with ARR reviews (such as rejected EACL main conference papers), upload the submission and the existing reviews here: (URL to come).
-
-<!-- To commit a paper with ARR reviews (such as rejected EACL main conference papers), upload the submission and a PDF of the reviews & meta-review here: (URL to come).
-The PDF with the reviews does not need to be anonymized. -->
 
 #### Non-archival papers
 
@@ -76,4 +73,4 @@ Papers from EACL 2027 are welcome.
 Non-archival papers do not have to follow the ACL formatting/length guidelines and should not be anonymized.
 Non-archival submissions do not undergo full peer review at VarDial and are accepted based on relevance/quality at the discretion of the organizers.
 
-To submit a non-archival paper, upload the camera-ready PDF and a link to the proceedings (or a copy of the acceptance email, if the proceedings are not yet available) to Softconf: (URL to come).
+To submit a non-archival paper, upload the camera-ready PDF and a link to the proceedings (or a copy of the acceptance email, if the proceedings are not yet available) to Softconf: [https://softconf.com/eacl2027/VarDial2027/](https://softconf.com/eacl2027/VarDial2027/).
