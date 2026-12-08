@@ -44,3 +44,9 @@ Papers presented at the past editions of VarDial focused on machine translation 
 - Marcos Zampieri (George Mason University, USA)
 
 **Contact:** v.blaschke æt rug.nl · yves.scherrer æt ifi.uio.no
+
+### Updates
+
+- 08.12.2026: OpenReview link added (ARR commitment)
+- 05.12.2026: Softconf link added
+- 04.12.2026: Updates to the submission deadlines posted
