@@ -63,7 +63,7 @@ Contributions must be submitted to Softconf: [https://softconf.com/eacl2027/VarD
 
 #### Papers with ARR reviews
 
-To commit a paper with ARR reviews (such as rejected EACL main conference papers), upload the submission and the existing reviews here: (URL to come).
+Use this link to commit a paper with ARR reviews (such as rejected EACL main conference papers): [https://openreview.net/group?id=eacl.org/EACL/2027/Workshop/VarDial_ARR_Commitment](https://openreview.net/group?id=eacl.org/EACL/2027/Workshop/VarDial_ARR_Commitment).
 
 #### Non-archival papers
 
